@@ -36,7 +36,7 @@
 <main>
 <section id="pt" lang="pt-BR">
 <h1>Esquilo — Política de Privacidade</h1>
-<p><em>Última atualização: 16 de dezembro de 2026 (versão 0.22.0; novas fontes públicas do Banco Central)</em></p>
+<p><em>Última atualização: 22 de dezembro de 2026 (versão 0.30.0; gastos pelas notificações do banco, opcional)</em></p>
 <p>Esta política explica como o app <strong>Esquilo</strong> (pacote <code>com.bobeierlabs.esquilo_financas</code>), app de organização financeira pessoal desenvolvido pela <strong>Bobéier Labs</strong>, trata os seus dados.</p>
 
 <h2>1. Dados coletados</h2>
@@ -81,29 +81,43 @@
   <li><strong>Estado da rede</strong>: saber se o celular está no Wi-Fi, para os downloads grandes.</li>
   <li><strong>Biometria</strong>: bloqueio por digital ou PIN.</li>
   <li><strong>Notificações</strong> e <strong>iniciar com o celular</strong>: lembrete de contas no dia do vencimento, mesmo depois de reiniciar o celular. O texto do lembrete não mostra valores.</li>
+  <li><strong>Acesso às notificações</strong> (opcional, desligado no início): sugerir gastos a partir dos avisos do banco. Ver o item 9.</li>
 </ul>
 
 <h2>8. Widget da tela inicial</h2>
 <p>Se você adicionar o widget, ele mostra o saldo previsto do mês e as próximas contas, com dados lidos só do celular. Com o bloqueio por digital ligado, o widget esconde os valores e mostra apenas "Toque para abrir".</p>
 
-<h2>9. Exclusão dos dados</h2>
+<h2>9. Gastos pelas notificações do banco (opcional)</h2>
+<p>Esta função começa <strong>desligada</strong>. Ela só funciona se você ligar em Mais &gt; Gastos pelas notificações, aceitar o aviso, escolher os bancos e liberar o acesso às notificações no Android.</p>
+<ul>
+  <li><strong>O que o app lê:</strong> o título e o texto das notificações dos bancos que você escolheu. Eles podem ter valor, loja, nome de pessoas e o final do cartão.</li>
+  <li><strong>Apps do seu celular:</strong> o Esquilo não vasculha o seu celular. Ele só verifica quais bancos da lista dele estão instalados. Se o seu banco não estiver nela, você pode incluí-lo: o Android mostra os apps do celular e o Esquilo recebe só o app em que você tocar. Ele não vê, não guarda e não envia a lista de apps. Os bancos que você escolheu ficam guardados só no celular, até você desligar a função.</li>
+  <li><strong>Outros apps:</strong> o Android libera o acesso a todas as notificações de uma vez. Nas dos apps que você não escolheu, o Esquilo olha só de qual app veio e descarta na hora, sem ler o texto nem guardar nada.</li>
+  <li><strong>Para que serve:</strong> só para sugerir o lançamento de um gasto. Nada é lançado sem você conferir e salvar.</li>
+  <li><strong>Onde fica:</strong> só no seu celular. Nada é enviado a nós nem a terceiros. Enquanto espera você abrir o app, o texto fica criptografado.</li>
+  <li><strong>Por quanto tempo:</strong> o que não parece gasto é apagado quando você abre o app. O texto da notificação é apagado quando você lança ou ignora a sugestão, ou depois de 30 dias. Do gasto lançado, ficam os dados que você salvou e o valor, a loja, a data, o banco e o final do cartão, para não duplicar ao importar a fatura ou o extrato.</li>
+  <li><strong>Backup:</strong> as sugestões ainda sem resposta entram no backup manual, que é protegido pela sua senha.</li>
+  <li><strong>Como desligar:</strong> em Mais &gt; Gastos pelas notificações, ou nas configurações do Android. Ao desligar, o app para de ler as notificações.</li>
+</ul>
+
+<h2>10. Exclusão dos dados</h2>
 <p>Desinstalar o app ou limpar os dados dele apaga tudo do celular. Como não temos servidor, não guardamos nenhuma cópia. Arquivos de backup que você salvou em outro lugar ficam sob seu controle.</p>
 
-<h2>10. Crianças</h2>
+<h2>11. Crianças</h2>
 <p>O app não é direcionado a menores de 13 anos.</p>
 
-<h2>11. Seus direitos (LGPD)</h2>
+<h2>12. Seus direitos (LGPD)</h2>
 <p>Os seus dados ficam com você, no seu celular. Você pode ver, corrigir, exportar e apagar tudo pelo próprio app. Dúvidas sobre a Lei Geral de Proteção de Dados: fale conosco pelo contato abaixo.</p>
 
-<h2>12. Mudanças</h2>
+<h2>13. Mudanças</h2>
 <p>A versão mais recente desta política fica sempre nesta página, com a data de atualização.</p>
 
-<h2>13. Contato</h2>
+<h2>14. Contato</h2>
 <p><a href="mailto:bobeierlabs@gmail.com">bobeierlabs@gmail.com</a></p>
 </section>
 <section id="en" lang="en">
 <h1>Esquilo — Privacy Policy</h1>
-<p><em>Last updated: December 16, 2026 (version 0.22.0; new public Central Bank sources)</em></p>
+<p><em>Last updated: December 22, 2026 (version 0.30.0; expenses from bank notifications, optional)</em></p>
 <p>This policy explains how the <strong>Esquilo</strong> app (package <code>com.bobeierlabs.esquilo_financas</code>), a personal finance app developed by <strong>Bobéier Labs</strong>, handles your data.</p>
 
 <h2>1. Data we collect</h2>
@@ -148,24 +162,38 @@
   <li><strong>Network state</strong>: check if the phone is on Wi-Fi, for large downloads.</li>
   <li><strong>Biometrics</strong>: fingerprint or PIN lock.</li>
   <li><strong>Notifications</strong> and <strong>run at startup</strong>: bill reminders on the due date, even after the phone restarts. Reminder text shows no amounts.</li>
+  <li><strong>Notification access</strong> (optional, off by default): suggest expenses from bank alerts. See item 9.</li>
 </ul>
 
 <h2>8. Home screen widget</h2>
 <p>If you add the widget, it shows the month's expected balance and upcoming bills, using data read only from the phone. When the fingerprint lock is on, the widget hides all amounts and shows only "Tap to open".</p>
 
-<h2>9. Data deletion</h2>
+<h2>9. Expenses from bank notifications (optional)</h2>
+<p>This feature is <strong>off</strong> by default. It only works if you turn it on in Mais &gt; Gastos pelas notificações, accept the notice, choose the banks and allow notification access in Android.</p>
+<ul>
+  <li><strong>What the app reads:</strong> the title and text of notifications from the banks you chose. They may include amounts, stores, people's names and the last digits of your card.</li>
+  <li><strong>Apps on your phone:</strong> Esquilo does not scan your phone. It only checks which banks on its own list are installed. If your bank is not on it, you can add it: Android shows the apps on the phone and Esquilo receives only the app you tap. It does not see, store or send the list of apps. The banks you chose are stored only on the phone, until you turn the feature off.</li>
+  <li><strong>Other apps:</strong> Android grants access to all notifications at once. For apps you did not choose, Esquilo only checks which app the notification came from and discards it immediately, without reading the text or storing anything.</li>
+  <li><strong>What it is for:</strong> only to suggest an expense entry. Nothing is recorded unless you review and save it.</li>
+  <li><strong>Where it is kept:</strong> only on your phone. Nothing is sent to us or to third parties. While waiting for you to open the app, the text is stored encrypted.</li>
+  <li><strong>For how long:</strong> anything that does not look like an expense is deleted when you open the app. The notification text is deleted when you save or ignore the suggestion, or after 30 days. For a saved expense, the app keeps the data you saved and the amount, store, date, bank and last card digits, to avoid duplicates when you import a card bill or statement.</li>
+  <li><strong>Backup:</strong> suggestions you have not answered yet are included in the manual backup, which is protected by your password.</li>
+  <li><strong>How to turn it off:</strong> in Mais &gt; Gastos pelas notificações, or in Android settings. Once off, the app stops reading notifications.</li>
+</ul>
+
+<h2>10. Data deletion</h2>
 <p>Uninstalling the app or clearing its data deletes everything from the phone. Since we have no server, we keep no copy. Backup files you saved elsewhere remain under your control.</p>
 
-<h2>10. Children</h2>
+<h2>11. Children</h2>
 <p>The app is not directed at children under 13.</p>
 
-<h2>11. Your rights (LGPD)</h2>
+<h2>12. Your rights (LGPD)</h2>
 <p>Your data stays with you, on your phone. You can view, correct, export and delete everything in the app. Questions about Brazil's General Data Protection Law (LGPD): contact us below.</p>
 
-<h2>12. Changes</h2>
+<h2>13. Changes</h2>
 <p>The latest version of this policy is always on this page, with its update date.</p>
 
-<h2>13. Contact</h2>
+<h2>14. Contact</h2>
 <p><a href="mailto:bobeierlabs@gmail.com">bobeierlabs@gmail.com</a></p>
 </section>
 </main>
